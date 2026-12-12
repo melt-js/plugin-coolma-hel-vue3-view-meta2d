@@ -1,12 +1,9 @@
-# plugin-coolma-hel-vue3-view-meta2d
+# 已更名（冻结）
 
-Coolma 远程视图产物（只放产物，源码在 `ui-javascript/coolma-all` 的
-`plugin-coolma-hel-vue3-view-meta2d/`）。
+`plugin-coolma-hel-vue3-view-meta2d` 已按命名规范改为 `plugin-coolma-hel-vue3-scada-meta2d`。
 
-- HEL 清单：`hel-meta.json`
-- 视图描述：`view.json`
-- 独立演示：`index.html`
-- 引擎：le5le meta2d `@meta2d/core@2.0.1`（MIT）
+- 新站点：https://melt-js.github.io/plugin-coolma-hel-vue3-scada-meta2d/index.html
+- 新清单：https://melt-js.github.io/plugin-coolma-hel-vue3-scada-meta2d/hel-meta.json
+- 源码：`coolma-all/plugin-coolma-hel-vue3-scada-meta2d`
 
-装进 Coolma：设置 → 外观 → 远程视图 → 填
-`https://melt-js.github.io/plugin-coolma-hel-vue3-view-meta2d/hel-meta.json`
+本仓库只保留跳转页，不再发布产物。
