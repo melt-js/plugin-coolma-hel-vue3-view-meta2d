@@ -6,7 +6,7 @@
     "online_version": "0.1.0",
     "build_version": "0.1.0",
     "platform": "unpkg",
-    "create_at": "2026-12-12T05:30:36.015Z"
+    "create_at": "2026-12-12T05:53:04.530Z"
   },
   "version": {
     "plugin_ver": "5.4.3",
@@ -42,7 +42,7 @@
       "bodyAssetList": []
     },
     "html_content": "",
-    "create_at": "2026-12-12T05:30:36.015Z",
+    "create_at": "2026-12-12T05:53:04.530Z",
     "desc": "HEL 远程视图：le5le meta2d 组态图 / 数据流图编辑器，接管 Coolma 主工作区，原版引擎不套壳",
     "view": {
       "schema_version": 3,
