@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 3,
+  "kind": "view",
+  "id": "plugin-coolma-hel-vue3-view-meta2d",
+  "version": "0.1.0",
+  "name": "meta2d 组态图",
+  "description": "le5le meta2d 组态 / 数据流图编辑器：原版引擎直接跑在宿主页面里，不套 Vue 壳、不换栈；图数据存本地草稿，可导入导出 JSON 与 PNG。",
+  "compatibility": {
+    "hostId": "coolma.desktop.vue3",
+    "viewApiRange": "^1.0.0",
+    "runtime": "vue3",
+    "vueRange": ">=3.5.0 <4.0.0"
+  },
+  "targets": [
+    {
+      "id": "workspace",
+      "layout": "Meta2dView",
+      "role": "view",
+      "required": true,
+      "description": "接管编辑器主区，顶栏与侧栏保留"
+    }
+  ],
+  "entry": {
+    "title": "meta2d 组态图",
+    "icon": "schema",
+    "order": 30
+  },
+  "capabilities": [],
+  "theme": {
+    "modes": [
+      "light",
+      "dark"
+    ],
+    "defaultMode": "light",
+    "tokens": {
+      "accentSeed": "#2563eb",
+      "primary": "#2563eb",
+      "onPrimary": "#ffffff",
+      "background": "#ffffff",
+      "surface": "#ffffff",
+      "sidebar": "#f5f7fa",
+      "text": "#26313f",
+      "textMuted": "#64748b",
+      "border": "rgba(38, 49, 63, 0.12)",
+      "hover": "rgba(38, 49, 63, 0.06)",
+      "selection": "rgba(37, 99, 235, 0.18)",
+      "primarySoft": "#dbeafe",
+      "codeBackground": "rgba(38, 49, 63, 0.05)"
+    },
+    "palette": [
+      {
+        "hex": "#ffffff",
+        "weight": 0.4
+      },
+      {
+        "hex": "#dbeafe",
+        "weight": 0.25
+      },
+      {
+        "hex": "#2563eb",
+        "weight": 0.2
+      },
+      {
+        "hex": "#26313f",
+        "weight": 0.15
+      }
+    ],
+    "preferences": {}
+  },
+  "exports": {
+    "viewDefinition": "viewDefinition",
+    "layout": "Meta2dView"
+  },
+  "slots": [],
+  "assets": [],
+  "attribution": {
+    "role": "上游引擎直嵌",
+    "note": "引擎为 le5le/meta2d.js 的 @meta2d/core@2.0.1（MIT），未改源码，仅在构建期把 4 个 module worker 内联成 blob 以适配远程视图的同源限制。"
+  },
+  "distribution": {
+    "visibility": "public-template",
+    "publish": false,
+    "offline": true,
+    "note": "视图不声明宿主能力：草稿走自己的 IndexedDB，导出走文件，不依赖 notes / command 通道。"
+  },
+  "license": {
+    "code": "MIT",
+    "upstream": "MIT"
+  }
+}

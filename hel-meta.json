@@ -1,0 +1,61 @@
+{
+  "app": {
+    "name": "plugin-coolma-hel-vue3-view-meta2d",
+    "app_group_name": "plugin-coolma-hel-vue3-view-meta2d",
+    "git_repo_url": "https://github.com/ui-javascript/coolma-all",
+    "online_version": "0.1.0",
+    "build_version": "0.1.0",
+    "platform": "unpkg",
+    "create_at": "2026-12-12T05:30:36.015Z"
+  },
+  "version": {
+    "plugin_ver": "5.4.3",
+    "extract_mode": "build",
+    "sub_app_name": "",
+    "sub_app_version": "plugin-coolma-hel-vue3-view-meta2d@0.1.0",
+    "version_tag": "0.1.0",
+    "src_map": {
+      "webDirPath": "https://melt-js.github.io/plugin-coolma-hel-vue3-view-meta2d/",
+      "htmlIndexSrc": "",
+      "extractMode": "all",
+      "iframeSrc": "",
+      "chunkCssSrcList": [
+        "https://melt-js.github.io/plugin-coolma-hel-vue3-view-meta2d/assets/style.css"
+      ],
+      "chunkJsSrcList": [
+        "https://melt-js.github.io/plugin-coolma-hel-vue3-view-meta2d/assets/index.js"
+      ],
+      "staticCssSrcList": [],
+      "staticJsSrcList": [],
+      "relativeCssSrcList": [],
+      "relativeJsSrcList": [],
+      "headAssetList": [
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "https://melt-js.github.io/plugin-coolma-hel-vue3-view-meta2d/assets/index.js",
+            "defer": "defer"
+          }
+        }
+      ],
+      "bodyAssetList": []
+    },
+    "html_content": "",
+    "create_at": "2026-12-12T05:30:36.015Z",
+    "desc": "HEL 远程视图：le5le meta2d 组态图 / 数据流图编辑器，接管 Coolma 主工作区，原版引擎不套壳",
+    "view": {
+      "schema_version": 3,
+      "kind": "view",
+      "descriptor_url": "https://melt-js.github.io/plugin-coolma-hel-vue3-view-meta2d/view.json",
+      "descriptor_sha256": "9921c5ea32984364efa9de47eacd18a855235f2edcd4b06a33a5367769f50bf7",
+      "id": "plugin-coolma-hel-vue3-view-meta2d",
+      "runtime": "vue3",
+      "view_api_range": "^1.0.0",
+      "targets": [
+        "workspace"
+      ],
+      "export_name": "viewDefinition"
+    }
+  }
+}
